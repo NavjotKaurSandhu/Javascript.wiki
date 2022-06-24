@@ -1,0 +1,1 @@
+Use Strict: It enforces better predictability of the code
